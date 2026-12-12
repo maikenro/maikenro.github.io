@@ -33,6 +33,9 @@ main.content > section {
      (49px = height of the name box, 1.5rem = gap below it) */
   margin-top: calc(-49px - 1.5rem);
 }
+.photo p {
+  margin: 0;   /* removes the extra white space under the photo */
+}
 .photo img {
   width: 100%;
   display: block;
