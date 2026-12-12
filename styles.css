@@ -26,9 +26,12 @@ main.content > section {
 /* Photo on the right, as before: the intro line and publications flow beside it */
 .photo {
   float: right;
-  width: 22%;
+  width: 176px;           /* fixed size, so it doesn't change with the window */
   padding: 0.6rem;
   margin-left: 1.5rem;
+  /* pull the photo up so its top lines up with the name box
+     (49px = height of the name box, 1.5rem = gap below it) */
+  margin-top: calc(-49px - 1.5rem);
 }
 .photo img {
   width: 100%;
@@ -47,7 +50,7 @@ main.content > section > h3:first-child {
 
 /* On phones: photo on its own line */
 @media (max-width: 600px) {
-  .photo { float: none; width: 60%; margin-left: 0; }
+  .photo { float: none; width: 60%; margin-left: 0; margin-top: 0; }
 }
 
 /* Fixed image width (instead of 50%) so the boxes can shrink to fit */
