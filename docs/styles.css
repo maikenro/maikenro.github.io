@@ -1,0 +1,10 @@
+body {
+  background: url("images/vinter1.webp") repeat;
+}
+
+/* White panel behind the text so it stays readable */
+main.content {
+  background: rgba(255, 255, 255, 0.88);
+  padding: 1.5rem 2rem;
+  border-radius: 8px;
+}

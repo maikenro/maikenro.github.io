@@ -1,10 +1,13 @@
 project: 
   type: website
   output-dir: docs
+  resources:
+    - images/vinter1.webp
   
 format: 
   html: 
     theme: simplex
+    css: styles.css
     toc: false
     mainfont: arial
     monofont: arial
