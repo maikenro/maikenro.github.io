@@ -48,9 +48,18 @@ main.content > section > h3:first-child {
   margin-top: 0;
 }
 
-/* On phones: photo on its own line */
+/* On phones: photo on its own line, below the intro text */
 @media (max-width: 600px) {
-  .photo { float: none; width: 60%; margin-left: 0; margin-top: 0; }
+  .photo { float: none; width: 40%; margin-left: 0; margin-top: 0; }
+  /* Order on phones: name, intro line, photo, then the sections */
+  main.content { display: flex; flex-direction: column; }
+  main.content > * { order: 4; }
+  #title-block-header { order: 1; }
+  main.content > .intro-text { order: 2; }
+  main.content > .photo { order: 3; }
+  /* Sharper background on phones: show the 1280px tile at 1/3 size,
+     so each image pixel matches a screen pixel (phones have ~3x screens) */
+  body { background-size: 427px auto; }
 }
 
 /* Fixed image width (instead of 50%) so the boxes can shrink to fit */
