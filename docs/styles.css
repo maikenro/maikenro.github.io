@@ -2,9 +2,75 @@ body {
   background: url("images/vinter1.webp") repeat;
 }
 
-/* White panel behind the text so it stays readable */
-main.content {
-  background: rgba(255, 255, 255, 0.88);
-  padding: 1.5rem 2rem;
-  border-radius: 8px;
+/* One white box each: title, intro line, photo, and each ### section */
+#title-block-header,
+.intro-text,
+.photo,
+main.content > section {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1rem 0.75rem;   /* top+bottom, left+right */
+  margin-bottom: 1.5rem;
+  width: fit-content;   /* each box only as wide as its content */
+  max-width: 100%;
+}
+
+#title-block-header {
+  padding: 0.25rem 0.5rem;   /* top+bottom, left+right */
+}
+#title-block-header h1.title,
+#title-block-header .quarto-title {
+  margin: 0;
+  padding: 0;
+}
+
+/* Photo on the right, as before: the intro line and publications flow beside it */
+.photo {
+  float: right;
+  width: 22%;
+  padding: 0.6rem;
+  margin-left: 1.5rem;
+}
+.photo img {
+  width: 100%;
+  display: block;
+}
+.intro-text {
+  display: flow-root;   /* box stops beside the photo */
+}
+.intro-text p {
+  margin: 0;
+}
+
+main.content > section > h3:first-child {
+  margin-top: 0;
+}
+
+/* On phones: photo on its own line */
+@media (max-width: 600px) {
+  .photo { float: none; width: 60%; margin-left: 0; }
+}
+
+/* Fixed image width (instead of 50%) so the boxes can shrink to fit */
+main.content > section img[width="50%"] {
+  width: 370px;
+  max-width: 100%;
+}
+
+/* Tighter boxes: associate professor line (all sides), PhD thesis and Other (top + bottom), Publications (top + bottom) */
+.intro-text {
+  padding: 0.3rem 0.5rem;   /* top+bottom, left+right */
+}
+#phd-thesis,
+#other {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+#publications {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+#publications > :last-child,
+#phd-thesis > :last-child,
+#other > :last-child {
+  margin-bottom: 0;   /* no extra gap under the last line */
 }

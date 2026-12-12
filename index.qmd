@@ -2,7 +2,13 @@
 title: MAIKEN RØED
 ---
 
-Associate professor, Oslo Business School, Oslo Metropolitan University <img src="/images/m.jpg" align="right" width="20%"/>
+::: {.photo}
+<img src="/images/m.jpg"/>
+:::
+
+::: {.intro-text}
+Associate professor, Oslo Business School, Oslo Metropolitan University
+:::
 
 ### PUBLICATIONS
 
